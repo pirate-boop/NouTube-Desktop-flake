@@ -8,10 +8,10 @@
 {
   noutube = {
     pname = "noutube";
-    version = "v0.3.6";
+    version = "v0.3.7";
     src = fetchurl {
-      url = "https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.6/linux-unpacked.zip";
-      sha256 = "sha256-fvPn51tnbeC95mVFlfEtru3RNW2hJo2mG1qIWkiWTdU=";
+      url = "https://github.com/nonbili/NouTube-Desktop/releases/download/v0.3.7/linux-unpacked.zip";
+      sha256 = "sha256-4Pw+Z/Z9E11zcANsf7hEtjiJc0t1uHMLmPcGGzEu7JY=";
     };
   };
 }
